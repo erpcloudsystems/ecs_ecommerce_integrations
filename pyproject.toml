@@ -11,6 +11,7 @@ dynamic = ["version"]
 dependencies = [
     "ShopifyAPI==12.4.0",  # update after resolving pyjwt conflict in frappe
     "boto3~=1.28.10",
+    "legacy-cgi>=2.6.4,<3; python_version >= '3.13'",  # ShopifyAPI 12.4.0 imports cgi, removed in Python 3.13
 ]
 
 [project.license]
